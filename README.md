@@ -2,9 +2,9 @@
 
 # Hi, I'm Zidanfath 👋
 
-### Software Engineer · Full-Stack, Mobile & AI
+### System Engineer · Software Developer
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1200&color=FF6B2B&center=true&vCenter=true&width=560&lines=System+Engineer+%40+Varnion;Lead+Engineer+%40+Rekanara+Digital+Labs;Edge+AI+%C2%B7+Multi-Agent+Systems+%C2%B7+Flutter;4%2B+years+shipping+web%2C+mobile+%26+backend" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1200&color=FF6B2B&center=true&vCenter=true&width=560&lines=System+Engineer+%40+Varnion;Founder+%40+Rekanara+Digital+Labs;Go+%C2%B7+Flutter+%C2%B7+Edge+AI+%C2%B7+Multi-Agent+Systems;4%2B+years+shipping+mobile%2C+web+%26+AI+systems" alt="Typing SVG" />
 
 <p>
   <a href="https://zidanfath.com"><img src="https://img.shields.io/badge/Portfolio-zidanfath.com-FF6B2B?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
@@ -19,19 +19,22 @@
 
 ## About Me
 
-I'm **Zidanfath**, a Software Engineer based in **South Jakarta, Indonesia 🇮🇩** with **4+ years** of experience building web, mobile, and backend systems for the ISP, banking, HR, and ticketing industries. I enjoy owning products end to end, from requirements and architecture to deployment and maintenance, and I've shipped multiple production apps on Google Play.
+I'm **Zidanfath**, a System Engineer and Software Developer based in **South Jakarta, Indonesia 🇮🇩** with **4+ years** of experience building mobile, web, enterprise, and AI-driven systems for the ISP, banking, HR, payments, and ticketing industries. I enjoy owning products end to end, from requirements and architecture to deployment and maintenance, and I've shipped multiple production apps on Google Play.
 
-- 💼 **System Engineer** at **PT Varnion Technology Semesta**, building multi-tenant platforms, LLM-powered services, and multi-agent automation
-- 🧪 **Lead Engineer** at **[Rekanara Digital Labs](https://github.com/Rekanara-Digital-Labs)**, handling all projects end to end
-- 🤖 Working on **Edge AI**: document OCR on NVIDIA Jetson, WiFi-based sensing on ESP32
-- 🏅 2× copyright registrations (HAKI) and 3rd place at Krenova Banyumas 2022
-- 🤝 Open to **freelance & collaboration**, reach out via [zidanfath.com](https://zidanfath.com)
+- 💼 **System Engineer** at **PT Varnion Technology Semesta** (since June 2026), rebuilding the internal project management system in **Go + Vite** as a multi-tenant platform for every division, with GitHub/GitLab connectors and project-scoped access control
+- 📱 Previously **Flutter Engineer** at Varnion (2024–2026), owning the **FIBERZONE** ISP customer app and the **Protelindo** app across the full mobile lifecycle
+- 🤖 **Edge AI & agents**: Indonesian ID & tax card (KTP/NPWP) OCR with YOLOv8 + Ollama on NVIDIA Jetson (98% field-level accuracy), a multi-agent ISP support system linked to Zabbix, and camera-free WiFi sensing on an ESP32-S3 mesh
+- 💬 Built a multi-tenant **WhatsApp management platform** with real-time multi-device sessions, webhooks, PgBouncer pooling, and a live WebSocket traffic monitor
+- 🚀 **Founder** of **[Rekanara Digital Labs](https://github.com/Rekanara-Digital-Labs)**, a hands-on software studio, and a **freelancer** with 20+ projects across Flutter, Astro, Next.js, Laravel, Go, Ruby on Rails, and Odoo
+- 🏅 2× copyright registrations (HAKI: DIGITS, Pinggu Hompimpaa), 3rd place at Krenova Banyumas 2022, and React Developer & Product Owner certifications (Digital Talent Scholarship)
+- 🔁 Agile Scrum practitioner, including as Scrum Master
+- 🤝 Open to **projects & collaboration**, reach out via [zidanfath.com](https://zidanfath.com)
 
 ---
 
 ## Rekanara Digital Labs
 
-I lead engineering at **Rekanara Digital Labs**, where I'm responsible for every project from architecture and development to deployment and maintenance. Client and internal work lives in the organization, while my Rekanara-related personal work is on a dedicated account.
+I founded **Rekanara Digital Labs**, a lean software studio where I cover every role, from client discovery and product planning to architecture, development, deployment, and maintenance. I personally deliver most of the work, and for larger engagements I assemble a team of trusted freelance engineers. Client and internal projects live in the organization; open-source starters and side projects live on [@rekanara](https://github.com/rekanara).
 
 <p>
   <a href="https://github.com/Rekanara-Digital-Labs"><img src="https://img.shields.io/badge/Organization-Rekanara--Digital--Labs-181717?style=flat-square&logo=github&logoColor=white" alt="Rekanara Digital Labs Organization"/></a>
@@ -41,15 +44,31 @@ I lead engineering at **Rekanara Digital Labs**, where I'm responsible for every
 
 ---
 
+## Open-Source Starters
+
+Production-ready starters I maintain and open-source, so a new project starts with auth, admin, and CI already done.
+
+| Template | Stack | What it is |
+|---|---|---|
+| [**govite-fullstack**](https://github.com/rekanara/govite-fullstack) | Go · Fiber · pgx + sqlc · goose · Vite · React | Go API + Vite/React admin |
+| [**railsvite-fullstack**](https://github.com/rekanara/railsvite-fullstack) | Ruby on Rails 8 · Vite · React | Drop-in Rails API port of the Go backend (same HTTP contract) with the Vite/React admin |
+| [**rails-hotwire-fullstack**](https://github.com/rekanara/rails-hotwire-fullstack) | Rails 8.1 · Hotwire · ViewComponent · Kamal 2 | Rails monolith with 2FA, users & roles, audit log, live notifications, API keys, webhooks, and i18n |
+| [**monorepo-fullstack**](https://github.com/rekanara/monorepo-vite-nestjs) | NestJS 11 · Prisma · React 19 · pnpm + Turborepo | NestJS API + Vite/React admin with JWT rotating refresh, RBAC, TOTP 2FA, audit, and FCM |
+| [**flutter-getx-clean-architecture**](https://github.com/rekanara/flutter-getx-clean-architecture) | Flutter · GetX · Dio | Clean Architecture boilerplate with JWT refresh retry, MQTT, FCM, Remote Config, and env switching |
+
+---
+
 ## Tech Stack
 
 | Area | Tools |
 |---|---|
-| **Languages** | <img src="https://skillicons.dev/icons?i=ts,js,php,python,dart,go" height="36"/><br/><sub>TypeScript · JavaScript · PHP · Python · Dart · Go</sub> |
+| **Languages** | <img src="https://skillicons.dev/icons?i=go,ts,js,dart,php,ruby,python" height="36"/><br/><sub>Go · TypeScript · JavaScript · Dart · PHP · Ruby · Python</sub> |
 | **Mobile** | <img src="https://skillicons.dev/icons?i=flutter,react,kotlin,swift" height="36"/><br/><sub>Flutter · React Native · Native Android (Kotlin) · Native iOS (Swift)</sub> |
 | **Frontend** | <img src="https://skillicons.dev/icons?i=react,nextjs,vue,astro,vite,tailwind" height="36"/><br/><sub>React · Next.js · Vue.js · Astro · Vite · Tailwind CSS</sub> |
-| **Backend** | <img src="https://skillicons.dev/icons?i=nestjs,express,laravel,go,python" height="36"/><br/><sub>NestJS · Express.js · Laravel · Go · AdonisJS · Strapi · Odoo · REST · WebSockets</sub> |
-| **AI & Edge** | <img src="https://skillicons.dev/icons?i=pytorch,opencv,arduino" height="36"/><br/><sub>YOLOv8 · Ollama · LLM Integration · Multi-Agent Systems · NVIDIA Jetson · ESP32 (ESP-IDF) · WASM</sub> |
+| **Backend** | <img src="https://skillicons.dev/icons?i=go,rails,laravel,nestjs,express,python" height="36"/><br/><sub>Go · Ruby on Rails · Laravel · NestJS · Express.js · AdonisJS · Strapi · REST · WebSockets · Webhooks</sub> |
+| **Architecture** | <sub>Multi-Tenant Systems · Access Control (RBAC) · Event-Driven Architecture · GitHub & GitLab Integrations · Offline-First Mobile</sub> |
+| **AI & Edge** | <img src="https://skillicons.dev/icons?i=pytorch,opencv,arduino" height="36"/><br/><sub>YOLOv8 · OCR · Ollama · Gemini API · Multi-Agent Systems · NVIDIA Jetson · ESP32-S3 (ESP-IDF) · Mesh Networking · WASM</sub> |
+| **Enterprise** | <sub>Odoo (customization, upgrades, deployment) · Power BI · Power Apps · Power Automate</sub> |
 | **Data & Infra** | <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,docker,nginx,linux" height="36"/><br/><sub>PostgreSQL · PgBouncer · MySQL · MongoDB · Redis · Docker · Nginx · Zabbix</sub> |
 | **Tools** | <img src="https://skillicons.dev/icons?i=git,github,figma,postman,vscode" height="36"/><br/><sub>Git · GitHub · Jira · Figma · Postman · VS Code</sub> |
 
@@ -58,8 +77,8 @@ I lead engineering at **Rekanara Digital Labs**, where I'm responsible for every
 ## GitHub Stats
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=zidhaanfa&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=FF6B2B&icon_color=FF6B2B&text_color=c9d1d9" alt="GitHub Stats"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=zidhaanfa&layout=compact&hide_border=true&bg_color=0d1117&title_color=FF6B2B&text_color=c9d1d9" alt="Top Languages"/>
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=zidhaanfa&theme=github_dark" alt="GitHub Stats"/>
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=zidhaanfa&theme=github_dark" alt="Top Languages"/>
   <br/>
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=zidhaanfa&hide_border=true&background=0d1117&stroke=30363d&ring=FF6B2B&fire=FF6B2B&currStreakLabel=FF6B2B&sideLabels=c9d1d9&dates=8b949e&currStreakNum=ffffff&sideNums=ffffff" alt="GitHub Streak"/>
 </div>
