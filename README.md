@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Zidan 👋
+# Hi, I'm Zidanfath 👋
 
 ### Software Engineer · Full-Stack, Mobile & AI
 
@@ -19,7 +19,7 @@
 
 ## About Me
 
-I'm **Muhamad Zidan Fathoni**, a Software Engineer based in **South Jakarta, Indonesia 🇮🇩** with **4+ years** of experience building web, mobile, and backend systems for the ISP, banking, HR, and ticketing industries. I enjoy owning products end to end, from requirements and architecture to deployment and maintenance, and I've shipped multiple production apps on Google Play.
+I'm **Zidanfath**, a Software Engineer based in **South Jakarta, Indonesia 🇮🇩** with **4+ years** of experience building web, mobile, and backend systems for the ISP, banking, HR, and ticketing industries. I enjoy owning products end to end, from requirements and architecture to deployment and maintenance, and I've shipped multiple production apps on Google Play.
 
 - 💼 **System Engineer** at **PT Varnion Technology Semesta**, building multi-tenant platforms, LLM-powered services, and multi-agent automation
 - 🧪 **Lead Engineer** at **[Rekanara Digital Labs](https://github.com/Rekanara-Digital-Labs)**, handling all projects end to end
